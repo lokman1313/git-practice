@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 # Git Practice
 
 ## What is Git?
@@ -13,3 +14,9 @@ Git is a version control system used to track changes in source code.
 - git pull: Get the latest changes.
 - git branch: List branches.
 - git stash: Temporarily save uncommitted changes.
+=======
+# git-practice
+
+hellow dear 
+>>>>>>> Stashed changes
+
